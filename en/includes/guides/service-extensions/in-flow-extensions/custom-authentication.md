@@ -117,7 +117,7 @@ Follow the steps below to configure a custom authenticator.
 6. If you select **External (Federated) User Authentication**, configure [JIT-User Provisioning]({{base_path}}/guides/authentication/jit-user-provisioning) according to your requirements. Additionally, review and set up [role assignments for user groups]({{base_path}}/guides/users/manage-roles/#assign-external-groups-to-a-role) to ensure seamless integration.
 
 !!! note
-    If you want to send extra HTTP request headers or extra parameters to your external service, you can add them in **Allowed headers** and **Allowed parameters** under the **Settings** tab in custom authenticator configuration.
+    If you want to passthrough HTTP request headers or query parameters coming from the client request to your external service, you can add them in **Allowed headers** and **Allowed parameters** under the **Settings** tab in custom authenticator configuration.
 
 ### Add the custom authenticator to an application login flow
 

@@ -84,16 +84,8 @@ You can run the Asgardeo docs and WSO2 Identity Server docs locally using Python
 
 4. Install the dependencies.
 
-   - WSO2 Identity Server
-
     ```bash
-    cd en/identity-server/{version} && pip3 install -r requirements.txt
-    ```
-
-   - Asgardeo
-
-    ```bash
-    cd en/asgardeo && pip3 install -r requirements.txt
+    pip3 install -r requirements.txt
     ```
 
 5. Run the project

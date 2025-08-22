@@ -590,16 +590,16 @@ Content-Type: application/json
 Pre-update password actions trigger conditionally based on configurable rule criteria. The rule configuration currently supports the following field:
 
 - Flow: The specific user password updating flows in the product.
-  - Admin initiated password reset
-  - Admin initiated password update
-  - Admin initiated user invite to set password
-  - Application initiated password update
-  - User initiated password reset
-  - User initiated password update
+      - Admin initiated password reset
+      - Admin initiated password update
+      - Admin initiated user invite to set password
+      - Application initiated password update
+      - User initiated password reset
+      - User initiated password update
 {% if not is_version == "7.1.0" %}
-  - User initiated registration
-  - Admin initiated registration
-  - Application initiated registration
+      - User initiated registration
+      - Admin initiated registration
+      - Application initiated registration
 {% endif %}
 
 The rule field supports the following operators:

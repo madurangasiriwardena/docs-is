@@ -51,8 +51,8 @@ Follow the steps below to configure an action.
         - No Authentication - No authentication (recommended only for testing purposes).
 
 {% if not is_version == "7.1.0" %}
-    - **Allowed headers**: Add the request headers you want to send to your external service.
-    - **Allowed Parameters**: Add the request parameters you want to send to your external service.
+    - **Allowed headers**: Add the request headers which are coming from the client request that you want to passthrough to your external service.
+    - **Allowed Parameters**: Add the query parameters which are coming from the client request that you want to passthrough to your external service.
   
         !!! note
             Currently, you can add allowed headers and parameters only in the Pre-Issue Access Token action.
